@@ -8,7 +8,10 @@ Each guide is written in Markdown (with Mermaid diagrams) and also published as 
 
 | Project | What it covers | Read |
 |---|---|---|
+| [MaaS Consumer Portal](./maas-consumer-portal/) | OIDC + OpenShift sign-in for the MaaS consumer portal, served from the MaaS gateway (kube-auth-proxy, Kuadrant AuthPolicy, controller-owned lifecycle). | [Guide](./maas-consumer-portal/README.md) · [Web](https://chaitanya1731.github.io/guides/maas-consumer-portal/) |
 | [Models as a Service](./models-as-a-service/) | Kubernetes-native control plane for governed, multi-tenant LLM inference on OpenShift (Gateway API, Kuadrant, KServe). | [Guide](./models-as-a-service/README.md) · [Web](https://chaitanya1731.github.io/guides/models-as-a-service/) |
+| [AI Gateway Payload Processing](./ai-gateway-payload-processing/) | Envoy ext_proc plugins for LLM traffic: model routing, federation, credential injection, guardrails. | [Guide](./ai-gateway-payload-processing/README.md) · [Web](https://chaitanya1731.github.io/guides/ai-gateway-payload-processing/) |
+| [odh-konflux-central](./odh-konflux-central/) | Central Konflux CI/CD configuration for OpenDataHub / OpenShift AI, and how the MaaS integration tests run. | [Guide](./odh-konflux-central/README.md) · [Web](https://chaitanya1731.github.io/guides/odh-konflux-central/) |
 
 *(More guides are added over time, one directory per project.)*
 
